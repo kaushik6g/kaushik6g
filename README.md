@@ -29,7 +29,14 @@ I enjoy figuring out how software can make everyday tasks easier. Some days that
 ## 🔥 GitHub activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kaushik6g&theme=tokyonight&hide_border=true" alt="Kaushik’s current and longest GitHub streaks and total contributions" width="80%"><br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaushik6g&theme=tokyonight" alt="GitHub stats including commits, pull requests and issues" width="48%">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kaushik6g&theme=tokyonight" alt="Top languages by commit count" width="48%">
+  <img src="https://streak-stats.demolab.com?user=kaushik6g&theme=tokyonight&hide_border=true" alt="Kaushik’s current and longest GitHub streaks and total contributions" width="495">
 </p>
+
+<details>
+<summary>View stats and top languages</summary>
+<br>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaushik6g&theme=tokyonight" alt="GitHub stats including commits, pull requests and issues" width="340">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kaushik6g&theme=tokyonight" alt="Top languages by commit count" width="340">
+</p>
+</details>
