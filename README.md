@@ -8,7 +8,7 @@
   <a href="https://www.instagram.com/kaushik_6g/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-**What would a photo sound like?** With Semantic Sonifier, I use image captions and mood scores to turn a scene into music. I’m also exploring how recommender systems find patterns in what people like.
+I enjoy figuring out how software can make everyday tasks easier. Some days that means experimenting with machine learning models in Python. Other days it means rethinking how a screen should work on a phone or in a browser.
 
 ## 🛠️ Tech stack
 
