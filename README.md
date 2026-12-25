@@ -14,7 +14,8 @@ I build apps that turn images into music, track daily routines, and help people 
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,php,powershell,mysql" alt="Python, TypeScript, JavaScript, C, C++, PHP, PowerShell and MySQL"><br>
-  <img src="https://skillicons.dev/icons?i=react,html,css,firebase,netlify,vercel,figma,lr" alt="React Native, HTML, CSS, Firebase, Netlify, Vercel, Figma and Adobe Lightroom">
+  <img src="https://skillicons.dev/icons?i=react,html,css,firebase,netlify,vercel,github,figma" alt="React Native, HTML, CSS, Firebase, Netlify, Vercel, GitHub and Figma"><br>
+  <sub>Mobile development with React Native and Expo · Photo editing with Adobe Lightroom</sub>
 </p>
 
 ## 🚀 Selected projects
