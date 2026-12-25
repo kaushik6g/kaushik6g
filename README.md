@@ -8,7 +8,7 @@
   <a href="https://www.instagram.com/kaushik_6g/"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-I build apps that turn images into music, track daily routines, and help people focus. I’m also interested in how recommender systems use collaborative filtering to learn from people’s choices.
+**What would a photo sound like?** With Semantic Sonifier, I use image captions and mood scores to turn a scene into music. I’m also exploring how recommender systems find patterns in what people like.
 
 ## 🛠️ Tech stack
 
@@ -18,11 +18,11 @@ I build apps that turn images into music, track daily routines, and help people 
   <sub>Mobile development with React Native and Expo · Photo editing with Adobe Lightroom</sub>
 </p>
 
-## 🚀 Selected projects
+## 🚀 What I’ve built
 
-| Project | What it does |
+| Project | Overview |
 | --- | --- |
-| **[Semantic Sonifier](https://github.com/kaushik6g/Semantic-Sonifier)** | Turns photos into music by pairing image captions and mood scores with MusicGen. |
+| **[Semantic Sonifier](https://github.com/kaushik6g/Semantic-Sonifier)** | Uses BLIP-2 and CLIP to describe a photo and guide MusicGen’s soundtrack. |
 | **[MediFill](https://github.com/kaushik6g/MediFill)** | Tracks doses, refills, and expiry dates across mobile and web with React Native and Expo. |
 | **[FocusGuard](https://github.com/kaushik6g/FocusGuard)** | Runs a local machine learning model on Windows to estimate focus and block distractions. |
 
@@ -30,6 +30,6 @@ I build apps that turn images into music, track daily routines, and help people 
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kaushik6g&theme=tokyonight&hide_border=true" alt="Kaushik’s current and longest GitHub streaks and total contributions" width="80%"><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Kaushik6g&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="Kaushik’s GitHub statistics" width="54%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaushik6g&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Most used languages across my repositories" width="42.5%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kaushik6g&theme=tokyonight" alt="GitHub stats including commits, pull requests and issues" width="48%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kaushik6g&theme=tokyonight" alt="Top languages by commit count" width="48%">
 </p>
